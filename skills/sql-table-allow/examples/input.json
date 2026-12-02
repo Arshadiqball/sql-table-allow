@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "invoices",
+    "lines"
+  ],
+  "used": [
+    "invoices",
+    "lines"
+  ],
+  "query": "select id from invoices join lines using (id)"
+}
